@@ -9,6 +9,7 @@ import Home from './pages/Home.jsx'
 import Cultos from './pages/Cultos.jsx'
 import Contatos from './pages/Contatos.jsx'
 import SaibaMais from './pages/SaibaMais.jsx'
+import { Analytics } from "@vercel/analytics/react";
 
 //lista com páginas em formato de objeto
 const router = createBrowserRouter([
@@ -44,5 +45,6 @@ const router = createBrowserRouter([
 createRoot(document.getElementById('root')).render(
   <StrictMode>
     <RouterProvider router={router}/>
+    <Analytics />
   </StrictMode>,
 )
