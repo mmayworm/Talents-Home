@@ -1,0 +1,69 @@
+.container_main {
+  background: linear-gradient(
+    90deg,
+    rgba(250, 240, 230, 1) 0%,
+    rgba(105, 122, 78, 1) 100%
+  );
+  
+  min-height: 80vh;
+  width: 100vw;
+  max-width: 1900px;
+  margin: 0rem auto;
+  max-width: 100%;
+  overflow-x: hidden;
+}
+.headerContainer {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  /* align-items: center;  */
+  min-height: 70vh;
+}
+.selection_container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto;
+  gap: 2rem;
+}
+@keyframes girar {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Aplica a animação ao ícone */
+.icone {
+  margin-top: 2rem;
+  animation-name: girar;
+  animation-duration: 15s; /* Tempo total da animação */
+  animation-timing-function: linear; /* Velocidade constante */
+  animation-iteration-count: calc(60s); /* Repete para sempre */
+}
+.containerIcone {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.titulo {  
+  font-family: 'Montserrat', sans-serif; /* Fonte moderna, limpa e versátil */
+  font-weight: 700; /* Negrito para destaque */
+  font-size: 3.5em; /* Tamanho grande para um título principal */
+  color: #14553D; /* Um tom de verde-mar ou verde-floresta, que transmite frescor, esperança e natureza (remetendo ao ícone da folha e ao verde original) */
+  text-align: center; /* Centralizado para equilíbrio e destaque */
+  margin-top: 50px; /* Espaçamento superior para não ficar colado */
+  letter-spacing: -1px; /* Ajusta o espaçamento entre letras para um visual mais coeso */
+  line-height: 1.2; /* Espaçamento entre linhas, se o título tiver mais de uma linha */
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1); /* Sombra sutil para profundidade */
+}
+span.casa {
+  font-family: 'Playfair Display', serif; /* Fonte serifada para elegância */
+  font-weight: 400; /* Normal */
+  font-size: 0.9em; /* Ligeiramente menor para contraste */
+  color: #B96426; /* Um tom de roxo/lavanda para suavidade */
+  font-style: italic; /* Itálico para um toque pessoal */
+}

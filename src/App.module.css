@@ -1,0 +1,9 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.container_main {
+  background: linear-gradient(90deg,rgba(250, 240, 230, 1) 0%, rgba(105, 122, 78, 1) 100%);
+  
+}

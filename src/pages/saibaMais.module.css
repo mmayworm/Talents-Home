@@ -1,0 +1,51 @@
+.containerServicos {
+  background: linear-gradient(
+    90deg,
+    rgba(250, 240, 230, 1) 0%,
+    rgba(105, 122, 78, 1) 100%
+  );
+  height: 70vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #697a4e;
+}
+
+.containerImagem {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 40vw;
+  max-height: 100%;
+  margin: 1rem;
+  background-size: cover;
+  overflow: hidden;
+  margin-top: 2rem;
+}
+
+.containerImagem img {
+  width: 40vw;
+  max-width: 70%;
+  max-height: 100%;
+  box-shadow: 0 -5px 15px rgba(0, 0, 0, 0.5); /* Sombra levemente à esquerda, e mais para baixo (efeito de altura) */
+  object-fit: cover;
+}
+/* CSS Mobile */
+@media (max-width: 800px) {
+  .containerServicos {
+    flex-direction: column;
+    height: auto;
+  }
+  .containerImagem {
+    width: 90vw;
+    max-height: 48vh;
+  }
+  .containerImagem img {
+    min-width: 100%;
+    margin: 0;
+    padding: 0;
+    max-height: 100%;
+    object-fit: cover;
+    object-position: 0% 35%;
+  }
+}

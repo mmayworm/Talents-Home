@@ -1,0 +1,65 @@
+.containerIgreja {
+  min-height: 84vh;
+  color: rgb(64, 81, 64);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 5rem;
+  overflow: hidden;
+}
+strong {
+  color: rgb(192, 115, 21);
+  
+}
+.destaque {
+  font-family: Roboto;
+  text-transform: uppercase;
+  font-weight: 800;
+}
+h1 {
+  font-family: Oswald;
+  font-size: clamp(2rem, -1.5rem + 8vw, 4rem);
+}
+.reveal_effect span {
+  display: inline-block;
+  opacity: 0;
+  transform: translateY(10px);
+  animation: reveal 3s forwards;
+  margin-right: 0.5rem;
+}
+.reveal_effect span:nth-child(1) {
+  animation-delay: 1s;
+}
+
+.reveal_effect span:nth-child(2) {
+  animation-delay: 2s; /* Atraso de 0.2 segundos */
+}
+
+.reveal_effect span:nth-child(3) {
+  animation-delay: 3s;
+}
+h2 {
+  font-size: clamp(1em, 1em + 1vw, 1.5em);
+  text-align: center;
+  
+}
+
+
+/* Adicione mais seletores para cada palavra */
+
+@keyframes reveal {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@media (max-width: 800px) {
+  h2 span {
+  min-width: 100%;
+}
+}

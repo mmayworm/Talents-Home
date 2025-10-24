@@ -1,0 +1,48 @@
+.selectContainer {
+    margin-top: 1rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* height: 75vh;     */
+    
+}
+select {
+      background-color: #f0f0f0; /* Cor de fundo */
+      color:#697a4e;
+      border: 1px solid #ccc;   /* Borda */
+      padding: 10px;             /* Espaçamento interno */
+      border-radius: 20px;       /* Bordas arredondadas */
+      cursor: pointer;          /* Indica que é clicável */
+      font-family: 'Open Sans', sans-serif;
+      font-size: 1.1rem;     
+      min-width: 30vw; 
+}
+select:focus {
+      outline: none; /* Remove a borda padrão */
+      border-color: #007bff; /* Adiciona uma borda de outra cor */
+      box-shadow: 0 0 0 2px rgba(0, 123, 255, 0.25); /* Sombra ao focar */
+}   
+option {
+      background-color: #fff;
+      color: #023e84;
+      border: none;
+      /* font-size: 1.1rem; */
+}     
+.imgLoading {
+      max-width: 50px;
+}
+.btn {
+    background-color: #14553D;
+    color: #E0E0BC;
+    font-size: 1.1rem;
+    font-weight: 600;
+    padding: .5rem .9rem;
+    border-radius: 10px;
+    border: none;
+    font-family: 'Figtree',sans-serif;
+    box-shadow: inset 0 0 10px rgb(190, 166, 138);
+    margin-left: 1rem;
+}
+.btn:hover {
+      background-color: #b96122; /* Nova cor de fundo ao passar o mouse */
+    }

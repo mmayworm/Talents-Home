@@ -1,0 +1,17 @@
+footer {
+  background-color: #f8f8f8; /* Cor de fundo neutra */
+  color: #666; /* Cor de texto discreta */
+  text-align: center;
+  padding: 15px 0;
+  font-size: 12px; /* Tamanho de fonte menor */
+  margin-top: 30px;
+}
+
+.developer_info a {
+  color: #666; /* Cor do link discreta */
+  text-decoration: none;
+}
+
+.developer_info a:hover {
+  text-decoration: underline;
+}

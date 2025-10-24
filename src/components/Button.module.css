@@ -1,0 +1,16 @@
+
+.btn {
+    background-color: #daa153;
+    color: white;
+    font-size: 1.1rem;
+    font-weight: 600;
+    padding: .5rem .5rem;
+    border-radius: 10px;
+    border: none;
+    font-family: 'Figtree',sans-serif;
+    box-shadow: inset 0 0 10px rgb(190, 166, 138);
+    margin-top: 1rem;
+}
+.btn:hover {
+      background-color: #d98e25; /* Nova cor de fundo ao passar o mouse */
+    }

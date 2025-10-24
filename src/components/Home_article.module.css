@@ -1,0 +1,146 @@
+.article_container {
+  background: linear-gradient(
+    90deg,
+    rgba(250, 240, 230, 1) 0%,
+    rgba(105, 122, 78, 1) 100%
+  );
+  display: flex;
+  justify-content: center;
+  max-height: auto;
+  flex-wrap: wrap;
+  margin-top: 1rem;
+  background-color: white;
+  min-width: 80%;
+  /* margin: 0 auto; */
+  border-radius: 1rem;
+  border-top: solid 5px #7a754e;
+  border-bottom: solid 5px #7a754e;
+  overflow: hidden;
+  box-shadow: -8px 0 5px rgba(0, 0, 0, 0.1),
+    /* Sombra à esquerda (deslocamento negativo, cor, desfoque) */ 8px 0 5px
+      rgba(0, 0, 0, 0.1);
+}
+.article_presentation {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-family: Playfair;
+  animation-name: slideInFromLeft;
+  animation-duration: 1s;
+  animation-timing-function: ease-out;
+  animation-fill-mode: forwards; /* Mantém o estado final */
+  opacity: 0; /* Inicia invisível */
+  min-width: 45%;
+  background-color: rgba(0, 0, 0, 0.1); /* Preto com 50% de transparência */
+  margin-bottom: 1rem;
+  margin-top: 1rem;
+}
+@keyframes slideInFromLeft {
+  0% {
+    transform: translateX(
+      -100vw
+    ); /* Começa 100% da largura da tela à esquerda */
+    opacity: 0; /* Opcional: faz a div aparecer suavemente */
+  }
+  100% {
+    transform: translateX(0); /* Chega na posição normal */
+    opacity: 1; /* Opcional: div totalmente visível */
+  }
+}
+
+.article_presentation h1 {
+  font-size: clamp(2rem, 5vw, 4rem);
+  color: #697a4e;
+}
+.article_presentation h2 {
+  font-size: clamp(1.5rem, 4vw, 2rem);
+  color: #6a7953;
+}
+.article_presentation p {
+  font-size: clamp(1rem, 3vw, 1.5rem);
+  color: #747c66;
+}
+.article_img {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  object-fit: cover;
+  height: auto;
+  overflow: hidden;
+  animation-name: slideInFromRight;
+  animation-duration: 1s;
+  animation-timing-function: ease-out;
+  animation-fill-mode: forwards; /* Mantém o estado final */
+  opacity: 0; /* Inicia invisível */
+  min-width: 45%;
+  margin-top: 1rem;
+  background-color: rgba(0, 0, 0, 0.1); /* Preto com 50% de transparência */
+  margin-bottom: 1rem;
+}
+@keyframes slideInFromRight {
+  0% {
+    transform: translateX(
+      100vw
+    ); /* Começa 100% da largura da tela à esquerda */
+    opacity: 0; /* Opcional: faz a div aparecer suavemente */
+  }
+  100% {
+    transform: translateX(0); /* Chega na posição normal */
+    opacity: 1; /* Opcional: div totalmente visível */
+  }
+}
+.article_img img {
+  object-fit: cover;
+  width: 320px;
+  height: 500px;
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+}
+.btn {
+  background-color: #b97645;
+  color: #e0e0bc;
+  font-size: 1.1rem;
+  font-weight: 600;
+  padding: 0.5rem 0.9rem;
+  border-radius: 10px;
+  border: none;
+  font-family: "Figtree", sans-serif;
+  box-shadow: inset 0 0 10px rgb(190, 166, 138);
+  margin-left: 1rem;
+}
+.btn:hover {
+  background-color: #7a754e; /* Nova cor de fundo ao passar o mouse */
+}
+@media (max-width: 800px) {
+  .article_presentation {
+    min-width: 95%;
+    background: #ebefe3;
+    border-radius: 5px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Sombra com um desfoque suave */
+    padding-bottom: 1rem;
+    padding-top: 1rem;
+  }
+  .article_container {
+    background: linear-gradient(
+      90deg,
+      rgba(250, 240, 230, 1) 0%,
+      rgba(105, 122, 78, 1) 100%
+    );
+    flex-direction: column-reverse;
+  }
+  .article_img {
+    min-width: 95%;
+    margin: 0;
+    padding: 0;
+    height: 300px;
+  }
+  .article_img img {
+    min-width: 100%;
+    margin: 0;
+    padding: 0;
+    max-height: 100%;
+    object-fit: cover;
+    object-position: 0% 25%;
+  }
+}
